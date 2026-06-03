@@ -114,6 +114,13 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "AI Knowledge Assistant",
+    category: "AI Engineering",
+    description:
+      "A retrieval-augmented (RAG) assistant built with Python and FastAPI — document ingestion, vector search and LLM-powered answers over private knowledge bases.",
+    tags: ["Python", "FastAPI", "RAG", "LLMs"],
+  },
+  {
     title: "Tradephlo Platform",
     category: "Full-Stack",
     description:
