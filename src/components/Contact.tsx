@@ -57,7 +57,7 @@ export function Contact() {
       <footer className="mx-auto mt-20 max-w-6xl border-t border-border px-6 pt-8">
         <div className="flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground sm:flex-row">
           <p>
-            Â© {new Date().getFullYear()} {profile.name}. Built in {profile.location}.
+            © {new Date().getFullYear()} {profile.name}. Built in {profile.location}.
           </p>
           <div className="flex items-center gap-5">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-primary">

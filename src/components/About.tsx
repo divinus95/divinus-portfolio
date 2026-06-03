@@ -20,7 +20,7 @@ const highlights = [
   {
     icon: Award,
     title: "Recognized Talent",
-    text: "Fisher's Mathematics Prize â€” Overall Best Mathematics Student, Adisadel College.",
+    text: "Fisher's Mathematics Prize — Overall Best Mathematics Student, Adisadel College.",
   },
 ];
 

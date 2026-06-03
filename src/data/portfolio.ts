@@ -16,7 +16,7 @@ export const stats = [
   { value: "5+", label: "Years building software" },
   { value: "6", label: "Engineering roles" },
   { value: "3", label: "Countries delivered for" },
-  { value: "âˆž", label: "Systems shipped" },
+  { value: "∞", label: "Systems shipped" },
 ];
 
 export const skillGroups = [
@@ -50,7 +50,7 @@ export const experience = [
   {
     role: "Software Engineer",
     company: "GT Bank (Ghana) Limited",
-    period: "Mar 2025 â€“ Present",
+    period: "Mar 2025 – Present",
     location: "Accra, Ghana",
     points: [
       "Developer on the bank's core banking platform, Finacle, integrating APIs across multiple banking systems.",
@@ -59,7 +59,7 @@ export const experience = [
   {
     role: "Software Developer",
     company: "Tap and Hop Limited (Layercake Cloud, Australia)",
-    period: "Sep 2024 â€“ Mar 2025",
+    period: "Sep 2024 – Mar 2025",
     location: "Kumasi, Ghana",
     points: [
       "Built backend and frontend services with .NET MVC for a streaming platform.",
@@ -68,7 +68,7 @@ export const experience = [
   {
     role: "Software Developer",
     company: "Databank Group Limited",
-    period: "Jan 2024 â€“ Jul 2024",
+    period: "Jan 2024 – Jul 2024",
     location: "Accra, Ghana",
     points: [
       "Designed and developed in-house web and desktop applications.",
@@ -79,7 +79,7 @@ export const experience = [
   {
     role: "Full Stack Developer",
     company: "Phlo Systems Limited",
-    period: "Mar 2022 â€“ Dec 2023",
+    period: "Mar 2022 – Dec 2023",
     location: "London, United Kingdom",
     points: [
       "Customized the Acumatica ERP system for Ghanaian clients.",
@@ -90,7 +90,7 @@ export const experience = [
   {
     role: "Software & DevOps Engineer",
     company: "Adaptive Computer Solutions Limited",
-    period: "Sep 2020 â€“ Mar 2022",
+    period: "Sep 2020 – Mar 2022",
     location: "Accra, Ghana",
     points: [
       "Engineering trainee with the MTN Ghana developers team and MTN Fibre Broadband team.",
