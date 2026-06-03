@@ -1,7 +1,12 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Server, Code2, Award } from "lucide-react";
+import { GraduationCap, Server, Code2, Sparkles } from "lucide-react";
 
 const highlights = [
+  {
+    icon: Sparkles,
+    title: "AI Engineering",
+    text: "Building AI-powered services with Python & FastAPI — LLM integrations, RAG pipelines and vector search.",
+  },
   {
     icon: Server,
     title: "DevOps & Cloud",
@@ -10,19 +15,15 @@ const highlights = [
   {
     icon: Code2,
     title: "Full-Stack Builder",
-    text: "Backend services in .NET, Node.js and Spring Boot with React on the front.",
+    text: "Backend services in .NET, FastAPI, Node.js and Spring Boot with React on the front.",
   },
   {
     icon: GraduationCap,
     title: "BSc Computer Science",
     text: "Computer Science & Engineering, University of Mines and Technology (UMaT).",
   },
-  {
-    icon: Award,
-    title: "Recognized Talent",
-    text: "Fisher's Mathematics Prize — Overall Best Mathematics Student, Adisadel College.",
-  },
 ];
+
 
 export function About() {
   return (
@@ -46,8 +47,11 @@ export function About() {
               I've built and supported software across banking, telecom and enterprise.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              Whether I'm orchestrating Kubernetes clusters or shipping a full-stack
-              product, I care about reliability, clean delivery and real outcomes.
+              Lately I've been focused on AI engineering — designing Python and
+              FastAPI services that put large language models, retrieval-augmented
+              generation and vector search to work. Whether I'm orchestrating
+              Kubernetes clusters or shipping an AI product, I care about
+              reliability, clean delivery and real outcomes.
             </p>
           </motion.div>
 

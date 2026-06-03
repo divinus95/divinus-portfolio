@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { profile } from "@/data/portfolio";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
   { label: "About", href: "#about" },
@@ -44,6 +45,7 @@ export function Navbar() {
               {l.label}
             </a>
           ))}
+          <ThemeToggle />
           <a
             href={profile.github}
             target="_blank"
@@ -54,14 +56,18 @@ export function Navbar() {
           </a>
         </div>
 
-        <button
-          className="text-foreground md:hidden"
-          onClick={() => setOpen((v) => !v)}
-          aria-label="Toggle menu"
-        >
-          {open ? <X size={22} /> : <Menu size={22} />}
-        </button>
+        <div className="flex items-center gap-2 md:hidden">
+          <ThemeToggle />
+          <button
+            className="text-foreground"
+            onClick={() => setOpen((v) => !v)}
+            aria-label="Toggle menu"
+          >
+            {open ? <X size={22} /> : <Menu size={22} />}
+          </button>
+        </div>
       </nav>
+
 
       {open && (
         <div className="border-t border-border bg-background/95 backdrop-blur-xl md:hidden">

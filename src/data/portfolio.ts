@@ -1,9 +1,9 @@
 export const profile = {
   name: "Isaac Divinus Kwarteng",
   shortName: "Isaac Divinus",
-  title: "Software & DevOps Engineer",
+  title: "Software, DevOps & AI Engineer",
   tagline:
-    "Pragmatic, result-oriented Computer Scientist building reliable backend systems, cloud infrastructure, and full-stack products.",
+    "Pragmatic, result-oriented Computer Scientist building reliable backend systems, cloud infrastructure, and AI-powered products with Python, FastAPI, .NET and React.",
   location: "Accra, Ghana",
   email: "kwarteng.divinus@gmail.com",
   phone: "+233 24 848 0300",
@@ -21,16 +21,20 @@ export const stats = [
 
 export const skillGroups = [
   {
+    title: "AI Engineering",
+    items: ["Python", "FastAPI", "LLMs", "RAG", "OpenAI API", "LangChain", "Vector DBs", "Prompt Engineering"],
+  },
+  {
     title: "DevOps & Cloud",
     items: ["Azure", "AWS", "Docker", "Kubernetes", "Terraform", "CI/CD", "Helm", "NGINX", "Linux"],
   },
   {
     title: "Languages",
-    items: ["C#", "Java", "JavaScript", "Golang"],
+    items: ["Python", "C#", "Java", "JavaScript", "Golang"],
   },
   {
     title: "Backend",
-    items: [".NET", "Node.js", "Spring Boot", ".NET Web API", "REST APIs", "Hangfire"],
+    items: [".NET", "FastAPI", "Node.js", "Spring Boot", ".NET Web API", "REST APIs"],
   },
   {
     title: "Frontend",
@@ -109,6 +113,13 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "AI Knowledge Assistant",
+    category: "AI Engineering",
+    description:
+      "A retrieval-augmented (RAG) assistant built with Python and FastAPI — document ingestion, vector search and LLM-powered answers over private knowledge bases.",
+    tags: ["Python", "FastAPI", "RAG", "LLMs"],
+  },
   {
     title: "Tradephlo Platform",
     category: "Full-Stack",
