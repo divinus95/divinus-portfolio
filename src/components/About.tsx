@@ -47,8 +47,11 @@ export function About() {
               I've built and supported software across banking, telecom and enterprise.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              Whether I'm orchestrating Kubernetes clusters or shipping a full-stack
-              product, I care about reliability, clean delivery and real outcomes.
+              Lately I've been focused on AI engineering — designing Python and
+              FastAPI services that put large language models, retrieval-augmented
+              generation and vector search to work. Whether I'm orchestrating
+              Kubernetes clusters or shipping an AI product, I care about
+              reliability, clean delivery and real outcomes.
             </p>
           </motion.div>
 
