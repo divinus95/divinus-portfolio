@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { profile } from "@/data/portfolio";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
   { label: "About", href: "#about" },
