@@ -12,13 +12,13 @@ export function Hero() {
         aria-hidden
         width={1920}
         height={1280}
-        className="absolute inset-0 h-full w-full object-cover opacity-70"
+        className="absolute inset-0 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-grid opacity-30" aria-hidden />
+      <div className="absolute inset-0 bg-grid opacity-20" aria-hidden />
       <div
         className="absolute inset-0"
         aria-hidden
-        style={{ background: "var(--gradient-hero)" }}
+        style={{ background: "var(--hero-overlay)" }}
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pt-28 pb-16">
@@ -28,12 +28,12 @@ export function Hero() {
           transition={{ duration: 0.7, ease: "easeOut" }}
           className="max-w-3xl"
         >
-          <span className="inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-4 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur">
+          <span className="inline-flex items-center gap-2 rounded-full border border-hero-border bg-hero-card px-4 py-1.5 text-xs font-medium text-hero-muted backdrop-blur">
             <span className="h-2 w-2 rounded-full bg-primary" />
             Available for new opportunities
           </span>
 
-          <h1 className="mt-6 font-display text-5xl font-bold leading-[1.05] sm:text-6xl md:text-7xl">
+          <h1 className="mt-6 font-display text-5xl font-bold leading-[1.05] text-hero-foreground sm:text-6xl md:text-7xl">
             {profile.name.split(" ").slice(0, 2).join(" ")}{" "}
             <span className="text-gradient">{profile.name.split(" ").slice(2).join(" ")}</span>
           </h1>
@@ -42,7 +42,7 @@ export function Hero() {
             {profile.title}
           </p>
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-hero-muted sm:text-lg">
             {profile.tagline}
           </p>
 
@@ -55,13 +55,13 @@ export function Hero() {
             </a>
             <a
               href="#contact"
-              className="rounded-md border border-border bg-card/40 px-6 py-3 text-sm font-semibold text-foreground backdrop-blur transition-colors hover:bg-card"
+              className="rounded-md border border-hero-border bg-hero-card px-6 py-3 text-sm font-semibold text-hero-foreground backdrop-blur transition-opacity hover:opacity-90"
             >
               Get in touch
             </a>
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted-foreground">
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-hero-muted">
             <span className="inline-flex items-center gap-2">
               <MapPin size={16} className="text-primary" /> {profile.location}
             </span>
@@ -83,12 +83,12 @@ export function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.25, ease: "easeOut" }}
-          className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-4"
+          className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-hero-border bg-hero-border sm:grid-cols-4"
         >
           {stats.map((s) => (
-            <div key={s.label} className="bg-card/70 p-5 backdrop-blur">
+            <div key={s.label} className="bg-hero-card p-5 backdrop-blur">
               <div className="font-display text-3xl font-bold text-primary">{s.value}</div>
-              <div className="mt-1 text-xs text-muted-foreground">{s.label}</div>
+              <div className="mt-1 text-xs text-hero-muted">{s.label}</div>
             </div>
           ))}
         </motion.div>
@@ -96,7 +96,7 @@ export function Hero() {
 
       <a
         href="#about"
-        className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 text-muted-foreground"
+        className="absolute bottom-6 left-1/2 z-10 -translate-x-1/2 text-hero-muted"
         aria-label="Scroll down"
       >
         <ArrowDown className="animate-bounce" size={22} />
