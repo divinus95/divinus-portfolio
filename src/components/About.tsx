@@ -1,7 +1,12 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Server, Code2, Award } from "lucide-react";
+import { GraduationCap, Server, Code2, Sparkles } from "lucide-react";
 
 const highlights = [
+  {
+    icon: Sparkles,
+    title: "AI Engineering",
+    text: "Building AI-powered services with Python & FastAPI — LLM integrations, RAG pipelines and vector search.",
+  },
   {
     icon: Server,
     title: "DevOps & Cloud",
@@ -10,19 +15,15 @@ const highlights = [
   {
     icon: Code2,
     title: "Full-Stack Builder",
-    text: "Backend services in .NET, Node.js and Spring Boot with React on the front.",
+    text: "Backend services in .NET, FastAPI, Node.js and Spring Boot with React on the front.",
   },
   {
     icon: GraduationCap,
     title: "BSc Computer Science",
     text: "Computer Science & Engineering, University of Mines and Technology (UMaT).",
   },
-  {
-    icon: Award,
-    title: "Recognized Talent",
-    text: "Fisher's Mathematics Prize — Overall Best Mathematics Student, Adisadel College.",
-  },
 ];
+
 
 export function About() {
   return (
