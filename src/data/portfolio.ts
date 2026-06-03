@@ -1,9 +1,9 @@
 export const profile = {
   name: "Isaac Divinus Kwarteng",
   shortName: "Isaac Divinus",
-  title: "Software & DevOps Engineer",
+  title: "Software, DevOps & AI Engineer",
   tagline:
-    "Pragmatic, result-oriented Computer Scientist building reliable backend systems, cloud infrastructure, and full-stack products.",
+    "Pragmatic, result-oriented Computer Scientist building reliable backend systems, cloud infrastructure, and AI-powered products with Python, FastAPI, .NET and React.",
   location: "Accra, Ghana",
   email: "kwarteng.divinus@gmail.com",
   phone: "+233 24 848 0300",
