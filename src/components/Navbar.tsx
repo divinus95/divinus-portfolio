@@ -45,6 +45,7 @@ export function Navbar() {
               {l.label}
             </a>
           ))}
+          <ThemeToggle />
           <a
             href={profile.github}
             target="_blank"
@@ -54,6 +55,9 @@ export function Navbar() {
             GitHub
           </a>
         </div>
+
+        <div className="flex items-center gap-2 md:hidden">
+          <ThemeToggle />
 
         <button
           className="text-foreground md:hidden"
