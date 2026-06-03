@@ -21,16 +21,20 @@ export const stats = [
 
 export const skillGroups = [
   {
+    title: "AI Engineering",
+    items: ["Python", "FastAPI", "LLMs", "RAG", "OpenAI API", "LangChain", "Vector DBs", "Prompt Engineering"],
+  },
+  {
     title: "DevOps & Cloud",
     items: ["Azure", "AWS", "Docker", "Kubernetes", "Terraform", "CI/CD", "Helm", "NGINX", "Linux"],
   },
   {
     title: "Languages",
-    items: ["C#", "Java", "JavaScript", "Golang"],
+    items: ["Python", "C#", "Java", "JavaScript", "Golang"],
   },
   {
     title: "Backend",
-    items: [".NET", "Node.js", "Spring Boot", ".NET Web API", "REST APIs", "Hangfire"],
+    items: [".NET", "FastAPI", "Node.js", "Spring Boot", ".NET Web API", "REST APIs"],
   },
   {
     title: "Frontend",
