@@ -5,7 +5,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
+  { label: "Skill", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Work", href: "#work" },
   { label: "Contact", href: "#contact" },
@@ -25,8 +25,8 @@ export function Navbar() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled
-          ? "border-b border-border bg-background/80 backdrop-blur-xl"
-          : "border-b border-transparent"
+        ? "border-b border-border bg-background/80 backdrop-blur-xl"
+        : "border-b border-transparent"
         }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
