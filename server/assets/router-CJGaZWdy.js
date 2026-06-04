@@ -2,7 +2,7 @@ import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 import { createRootRouteWithContext, useRouter, Link, Outlet, HeadContent, Scripts, createFileRoute, lazyRouteComponent, createRouter } from "@tanstack/react-router";
 import { jsx, jsxs } from "react/jsx-runtime";
 import { useState, useEffect, createContext, useContext } from "react";
-const appCss = "/assets/styles-CyyjmQ-1.css";
+const appCss = "/divinus-portfolio/assets/styles-CyyjmQ-1.css";
 const THEMES = ["light", "dark", "dracula"];
 const STORAGE_KEY = "id-theme";
 const ThemeContext = createContext(void 0);
@@ -170,7 +170,7 @@ const Route$1 = createFileRoute("/sitemap.xml")({
     }
   }
 });
-const $$splitComponentImporter = () => import("./index-DOk0cnrb.js");
+const $$splitComponentImporter = () => import("./index-A7JLUeGd.js");
 const description = "Isaac Divinus Kwarteng — Software & DevOps Engineer specializing in .NET, cloud infrastructure, Kubernetes and full-stack development.";
 const Route = createFileRoute("/")({
   head: () => ({

@@ -5,7 +5,7 @@ import { ChevronRight, Check, Circle, Sun, Moon, Wand2, X, Menu, MapPin, Github,
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { u as useTheme } from "./router-BVvECq6Q.js";
+import { u as useTheme } from "./router-CJGaZWdy.js";
 import { motion } from "framer-motion";
 import "@tanstack/react-query";
 import "@tanstack/react-router";
@@ -361,7 +361,7 @@ function Navbar() {
     }
   );
 }
-const heroBg = "/assets/hero-bg-WMdRh9J_.jpg";
+const heroBg = "/divinus-portfolio/assets/hero-bg-WMdRh9J_.jpg";
 function Hero() {
   return /* @__PURE__ */ jsxs("section", { id: "home", className: "relative flex min-h-screen items-center overflow-hidden", children: [
     /* @__PURE__ */ jsx(
