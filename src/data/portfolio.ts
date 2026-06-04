@@ -46,7 +46,7 @@ export const skillGroups = [
   },
   {
     title: "Platforms & Tools",
-    items: ["Acumatica ERP", "ASP.NET Zero", "Azure DevOps", "Git", "Postman", "Jenkins"],
+    items: ["Acumatica ERP", "ASP.NET Zero", "Azure DevOps", "Git", "Postman"],
   },
 ];
 

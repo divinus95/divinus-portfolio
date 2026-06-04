@@ -24,15 +24,14 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled
           ? "border-b border-border bg-background/80 backdrop-blur-xl"
           : "border-b border-transparent"
-      }`}
+        }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a href="#home" className="font-display text-lg font-bold tracking-tight">
-          ID<span className="text-primary">.</span>
+          IDK<span className="text-primary">.</span>
         </a>
 
         <div className="hidden items-center gap-8 md:flex">
